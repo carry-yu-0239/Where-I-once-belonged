@@ -1,0 +1,8 @@
+/work/
+/V2/work/
+/outputs/
+/V2/outputs/
+__pycache__/
+*.py[cod]
+*.mp3
+*.mp4
